@@ -2,6 +2,15 @@
 
 Welcome to my comprehensive collection of deep learning projects covering Large Language Models (LLM), Computer Vision, Reinforcement Learning, and more!
 
+## 📄 Resume-Ready Project Descriptions
+
+**Looking for ATS-optimized project descriptions?** Check out [RESUME_PROJECTS.md](./RESUME_PROJECTS.md) for professionally formatted project descriptions ready to copy-paste into your resume. Each project includes:
+- Concise, action-oriented descriptions (2-4 lines)
+- Key technologies and frameworks highlighted
+- Quantifiable achievements and business impact
+- Direct GitHub links to individual projects
+- Organized by technology domain for easy navigation
+
 ## 📚 Overview
 
 This repository contains a curated collection of deep learning projects implemented in Jupyter Notebooks. These projects showcase practical applications and implementations across various domains of artificial intelligence and machine learning.
